@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniWell Log In</title>
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+<main class="log-in">
+<section class="div" aria-labelledby="page-title">
+<header class="rectangle">
+<h1 class="uniwell-your" id="page-title">
+<span class="text-wrapper">UniWell<br></span>
+<span class="span">Your wellbeing, your journey</span>
+</h1>
+</header>
+<form id="login-form" aria-label="Log in form">
+<div class="text-wrapper-2">
+<label for="email">Email:</label>
+</div>
+<input
+          class="rectangle-2"
+          id="email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          aria-required="true"
+        >
+<div class="text-wrapper-3">
+<label for="password">Password:</label>
+</div>
+<input
+          class="rectangle-3"
+          id="password"
+          name="password"
+          type="password"
+          autocomplete="current-password"
+          required
+          aria-required="true"
+        >
+<a class="text-wrapper-6" href="forgot-password.html">Forgot Password?</a>
+
+<button class="rectangle-4" type="submit">
+    <span class="text-wrapper-4">Log In</span>
+</button>
+</form>
+<p id="login-message" role="alert"></p>
+<section aria-labelledby="registration-title">
+<p class="new-here-please" id="registration-title">
+New Here?<br>
+Please register an account
+        </p>
+<div class="group">
+<div class="rectangle-5">
+<a class="text-wrapper-5" href="#register">Register</a>
+</div>
+</div>
+</section>
+</section>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>

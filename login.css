@@ -1,0 +1,388 @@
+.log-in {
+  width: 100%;
+  min-width: 360px;
+  min-height: 800px;
+  display: flex;
+}
+
+.log-in .div {
+  width: 360px;
+  height: 800px;
+  position: relative;
+  background-color: #fffdd0;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.log-in .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 360px;
+  height: 79px;
+  background-color: #679879;
+  border-radius: 25px 25px 0px 0px;
+}
+
+.log-in .uniwell-your {
+  position: absolute;
+  top: 8px;
+  left: 23px;
+  width: 160px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .text-wrapper {
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 20px;
+  letter-spacing: 0;
+}
+
+.log-in .span {
+  font-size: 12px;
+}
+
+.log-in .rectangle-2 {
+  position: absolute;
+  top: 221px;
+  left: 59px;
+  width: 241px;
+  height: 55px;
+  background-color: #85846c;
+  border-radius: 25px;
+}
+
+.log-in .rectangle-3 {
+  top: 310px;
+  left: 59px;
+  width: 241px;
+  background-color: #85846c;
+  position: absolute;
+  height: 55px;
+  border-radius: 25px;
+}
+
+.log-in .text-wrapper-2 {
+  position: absolute;
+  top: 191px;
+  left: 83px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .text-wrapper-3 {
+  position: absolute;
+  top: 281px;
+  left: 83px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .rectangle-4 {
+  top: 428px;
+  left: 121px;
+  width: 123px;
+  background-color: #74430ab8;
+  position: absolute;
+  height: 55px;
+  border-radius: 25px;
+}
+
+.log-in .text-wrapper-4 {
+  position: absolute;
+  top: 436px;
+  left: 161px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .new-here-please {
+  position: absolute;
+  top: 493px;
+  left: 59px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .group {
+  position: absolute;
+  top: 609px;
+  left: 121px;
+  width: 125px;
+  height: 55px;
+}
+
+.log-in .rectangle-5 {
+  top: 0;
+  left: 0;
+  width: 123px;
+  background-color: #74430ab8;
+  position: absolute;
+  height: 55px;
+  border-radius: 25px;
+}
+
+.log-in .text-wrapper-5 {
+  position: absolute;
+  top: 8px;
+  left: 32px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 15px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .text-wrapper-6 {
+  position: absolute;
+  top: 368px;
+  left: 193px;
+  font-family: "Sans Serif Collection-Regular", Helvetica;
+  font-weight: 400;
+  color: #9b0707;
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+.log-in {
+  width: 100%;
+  min-width: 360px;
+  min-height: 800px;
+  display: flex;
+}
+
+.log-in .div {
+  width: 360px;
+  height: 800px;
+  position: relative;
+  background-color: #fffdd0;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.log-in .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 360px;
+  height: 79px;
+  background-color: #679879;
+  border-radius: 25px 25px 0 0;
+}
+
+.log-in .uniwell-your {
+  position: absolute;
+  top: 8px;
+  left: 23px;
+  width: 160px;
+  margin: 0;
+  font-family: "Sans Serif Collection-Regular", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .text-wrapper {
+  font-family: "Sans Serif Collection-Regular", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 20px;
+  letter-spacing: 0;
+}
+
+.log-in .span {
+  font-size: 12px;
+}
+
+.log-in .rectangle-2,
+.log-in .rectangle-3 {
+  left: 59px;
+  width: 241px;
+  height: 55px;
+  position: absolute;
+  padding: 0 24px;
+  border: 0;
+  outline: 0;
+  background-color: #85846c;
+  border-radius: 25px;
+  color: #150a58;
+  font: inherit;
+  appearance: none;
+}
+
+.log-in .rectangle-2 {
+  top: 221px;
+}
+
+.log-in .rectangle-3 {
+  top: 310px;
+}
+
+.log-in .text-wrapper-2,
+.log-in .text-wrapper-3 {
+  position: absolute;
+  left: 83px;
+  font-family: "Sans Serif Collection-Regular", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .text-wrapper-2 {
+  top: 191px;
+}
+
+.log-in .text-wrapper-3 {
+  top: 281px;
+}
+
+.log-in .rectangle-4 {
+  top: 428px;
+  left: 121px;
+  width: 123px;
+  height: 55px;
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background-color: #74430ab8;
+  border-radius: 25px;
+  cursor: pointer;
+  appearance: none;
+}
+
+.log-in .text-wrapper-4 {
+  position: absolute;
+  top: 8px;
+  left: 40px;
+  font-family: "Sans Serif Collection-Regular", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .new-here-please {
+  position: absolute;
+  top: 493px;
+  left: 59px;
+  width: 241px;
+  margin: 0;
+  font-family: "Sans Serif Collection-Regular", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .group {
+  position: absolute;
+  top: 609px;
+  left: 121px;
+  width: 125px;
+  height: 55px;
+}
+
+.log-in .rectangle-5 {
+  top: 0;
+  left: 0;
+  width: 123px;
+  height: 55px;
+  position: absolute;
+  background-color: #74430ab8;
+  border-radius: 25px;
+}
+
+.log-in .text-wrapper-5 {
+  position: absolute;
+  top: 8px;
+  left: 32px;
+  font-family: "Sans Serif Collection-Regular", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #150a58;
+  font-size: 15px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in .text-wrapper-6 {
+  position: absolute;
+  top: 368px;
+  left: 193px;
+  font-family: "Sans Serif Collection-Regular", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #9b0707;
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.log-in input:focus-visible,
+.log-in button:focus-visible,
+.log-in a:focus-visible {
+  outline: 2px solid #150a58;
+  outline-offset: 3px;
+}
+
+.log-in input::placeholder {
+  color: transparent;
+}
+
+@media (max-width: 360px) {
+  .log-in {
+    min-width: 0;
+  }
+
+  .log-in .div {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .log-in .rectangle {
+    width: 100%;
+    border-radius: 0;
+  }
+}
+.log-in #login-message {
+    position: absolute;
+    top: 390px;
+    left: 30px;
+    width: 300px;
+    margin: 0;
+    text-align: center;
+    font-size: 13px;
+    color: #150a58;
+}
