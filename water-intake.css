@@ -1,0 +1,78 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8ff;
+    color: #26354a;
+}
+
+header {
+    background: #4778b8;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.container h2 {
+    margin-bottom: 12px;
+}
+
+.tracker {
+    background: white;
+    padding: 30px 20px;
+    margin-top: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.tracker h3 {
+    margin-bottom: 25px;
+}
+
+.progress {
+    background: #e3efff;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+#water-progress {
+    font-size: 25px;
+    font-weight: bold;
+    color: #3479c5;
+}
+
+#water-message {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #4778b8;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #315f99;
+}
