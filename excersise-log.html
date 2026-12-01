@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UniWell – Exercise Log</title>
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="exercise-log.css">
+</head>
+
+<body>
+
+    <main class="exercise-page">
+
+        <header class="exercise-header">
+
+            <div class="exercise-brand">
+                <h1>UniWell</h1>
+                <p>Your wellbeing, your journey</p>
+            </div>
+
+            <div class="menu-container">
+
+                <button class="menu-button" type="button">Menu</button>
+
+                <nav class="dropdown-menu">
+                    <a href="home.html">Home</a>
+                    <a href="water-intake.html">Water Intake</a>
+                    <a href="sleep-tracker.html">Sleep Tracker</a>
+                    <a href="exercise-log.html">Exercise Log</a>
+                </nav>
+
+            </div>
+
+        </header>
+
+        <section class="exercise-content">
+
+            <h2>Exercise Log</h2>
+
+            <div class="exercise-progress-card">
+                <p id="exercise-total">
+                    You have had 18 minutes of exercise so far today
+                </p>
+            </div>
+
+            <div class="exercise-target-card">
+                <p>Exercise Target is 45 Minutes</p>
+            </div>
+
+            <div class="exercise-message-card">
+                <p id="exercise-message">
+                    You have 27 more minutes of exercise to hit your target today.
+                    Nearly there!
+                </p>
+            </div>
+
+            <button
+                class="add-exercise-button"
+                type="button"
+                id="open-exercise-popup">
+                Add Exercise?
+            </button>
+
+            <div class="exercise-popup-overlay" id="exercise-popup">
+
+                <div class="exercise-popup-content">
+
+                    <p>How much exercise do you want to add?</p>
+
+                    <div class="exercise-input-container">
+
+                        <input
+                            type="number"
+                            id="exercise-amount"
+                            min="1"
+                            step="1"
+                            placeholder="0">
+
+                        <span>Minutes</span>
+
+                    </div>
+
+                    <button type="button" id="close-exercise-popup">
+                        Return
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="exercise-log.js"></script>
+    <script src="menu.js"></script>
+
+</body>
+
+</html>

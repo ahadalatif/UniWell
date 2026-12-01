@@ -1,0 +1,190 @@
+.dashboard {
+    min-height: 100vh;
+    background-color: #FFFDD0;
+    color: #160A58;
+    font-family: Georgia, serif;
+}
+
+.dashboard-header {
+    width: 100%;
+    min-height: 79px;
+    background-color: #67987A;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 23px;
+}
+
+.brand h1 {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 3px;
+}
+
+.brand p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.menu-button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    background-color: #FFFDD0;
+    color: #160A58;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.welcome-section {
+    max-width: 1000px;
+    margin: 20px auto 25px;
+    padding: 0 23px;
+}
+
+.welcome-section h2 {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.status-monitor {
+    width: calc(100% - 40px);
+    max-width: 600px;
+    margin: 0 auto 25px;
+    padding: 15px 20px;
+    background-color: rgba(158, 87, 7, 0.72);
+    border-radius: 25px;
+}
+
+.status-monitor h3 {
+    text-align: center;
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.status-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.progress-circle {
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+    background-color: #FFFDD0;
+    border-radius: 50%;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-circle span {
+    font-size: 19px;
+}
+
+.progress-circle small {
+    font-size: 13px;
+}
+
+.status-details p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.status-details strong {
+    font-weight: 400;
+}
+
+.features-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 35px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.feature-card {
+    min-height: 135px;
+    padding: 12px 8px;
+    background-color: rgba(158, 87, 7, 0.72);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.feature-card h3 {
+    font-size: 13px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.feature-card p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.feature-card button {
+    width: 100px;
+    min-height: 33px;
+    margin-top: auto;
+    border: none;
+    border-radius: 25px;
+    background-color: #86856D;
+    color: #160A58;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.feature-card button:hover {
+    background-color: #67987A;
+}
+
+@media (min-width: 768px) {
+    .welcome-section {
+        margin-top: 35px;
+    }
+
+    .welcome-section h2 {
+        font-size: 25px;
+    }
+
+    .status-monitor {
+        padding: 22px;
+    }
+
+    .features-section {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .feature-card {
+        min-height: 160px;
+        padding: 18px;
+    }
+
+    .feature-card h3 {
+        font-size: 16px;
+    }
+
+    .feature-card p {
+        font-size: 13px;
+    }
+}

@@ -1,45 +1,111 @@
-
-
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>UniWell - Water Intake</title>
+    <title>UniWell – Water Intake</title>
 
+    <link rel="stylesheet" href="global.css">
     <link rel="stylesheet" href="water-intake.css">
-
 </head>
 
 <body>
 
-    <header>
+    <main class="water-page">
 
-        <h1>UniWell</h1>
+        <header class="water-header">
 
-        <p>Your daily wellness journey</p>
+            <div class="water-brand">
+                <h1>UniWell</h1>
+                <p>Your wellbeing, your journey</p>
+            </div>
 
-    </header>
+            <div class="menu-container">
 
-    <main class="container">
+                <button class="menu-button" type="button">
+                    Menu
+                </button>
 
-        <h2>Water Intake Tracker</h2>
-
-        <p>Stay hydrated and take care of yourself!</p>
-
-        <section class="tracker">
-
-            <h3>Today's Water Intake</h3>
-
-            <div class="progress">
-
-                <p id="water-progress">0 / 2000 ml</p>
+                <nav class="dropdown-menu">
+                    <a href="home.html">Home</a>
+                    <a href="water-intake.html">Water Intake</a>
+                    <a href="sleep-tracker.html">Sleep Tracker</a>
+                </nav>
 
             </div>
 
-            <p id="water-message">Start drinking water today!</p>
+        </header>
+
+        <section class="water-content">
+
+            <h2>Water Intake</h2>
+
+            <div class="water-progress-card">
+                <p id="water-total">0 Glasses</p>
+                <p>Drank Today</p>
+            </div>
+
+            <div class="water-target-card">
+                <p>Water Target is 10 Glasses</p>
+            </div>
+
+            <div class="water-message-card">
+                <p id="water-message">
+                    You have 4 more glasses of water
+                    to drink today.
+                    <br>
+                    Keep it up!
+                </p>
+            </div>
+
+            <button
+                class="add-water-button"
+                type="button"
+                id="open-water-popup"
+            >
+                Add Water?
+            </button>
+
+            <div class="popup-overlay" id="water-popup">
+
+                <div class="water-popup-content">
+
+                    <p>How much water do you want to add?</p>
+
+                    <div class="water-input-container">
+
+                        <input
+                            type="number"
+                            id="water-amount"
+                            min="1"
+                            step="1"
+                            placeholder="0"
+                        >
+
+                        <span>Cups</span>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        id="close-water-popup"
+                    >
+                        Return
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="water-intake.js"></script>
+    <script src="menu.js"></script>
+
+</body>
+
+</html>

@@ -1,9 +1,9 @@
-// Import Firebase
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js";
 
 import { getAuth } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js";
 
-// Firebase configuration
+import { getFirestore } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js";
+
 const firebaseConfig = {
     apiKey: "AIzaSyAnALkqGvik0mewq3Oact0dYbuN8tHiYGw",
     authDomain: "uniwell-3399c.firebaseapp.com",
@@ -13,11 +13,13 @@ const firebaseConfig = {
     appId: "1:868949896159:web:a83c14d1761f60e08b726a"
 };
 
-// Initialise Firebase
 const app = initializeApp(firebaseConfig);
 
-// Initialise Authentication
 const auth = getAuth(app);
 
-// Export Firebase services
-export { app, auth };
+const db = getFirestore(app);
+
+
+export { app, auth, db };
+
+
