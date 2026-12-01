@@ -1,33 +1,46 @@
+const openPopupButton = document.getElementById("open-water-popup");
+const closePopupButton = document.getElementById("close-water-popup");
+const waterPopup = document.getElementById("water-popup");
 
-const dailyGoal = 2000;
-let waterIntake = 0;
+const waterInput = document.getElementById("water-amount");
+const waterTotalDisplay = document.getElementById("water-total");
+const waterMessage = document.getElementById("water-message");
 
-const progressText = document.getElementById("water-progress");
-const messageText = document.getElementById("water-message");
-const addButton = document.getElementById("add-water");
-const resetButton = document.getElementById("reset-water");
+let waterTotal = 0;
+const waterTarget = 10;
 
-function updateProgress() {
-    progressText.textContent =
-        waterIntake + " / " + dailyGoal + " ml";
+openPopupButton.addEventListener("click", () => {
+    waterPopup.classList.add("active");
+});
 
-    if (waterIntake >= dailyGoal) {
-        messageText.textContent =
-            "Congratulations! You reached your daily goal!";
-    } else {
-        messageText.textContent =
-            "Keep going! Every glass counts.";
+closePopupButton.addEventListener("click", () => {
+
+    const amount = Number(waterInput.value);
+
+    if (!Number.isInteger(amount) || amount <= 0) {
+        alert("Please enter a valid number of glasses.");
+        return;
     }
-}
 
-addButton.addEventListener("click", function () {
-    waterIntake += 250;
-    updateProgress();
+    waterTotal += amount;
+
+    waterTotalDisplay.textContent = `${waterTotal} Glasses`;
+
+    const remaining = waterTarget - waterTotal;
+
+    if (remaining > 0) {
+
+        waterMessage.innerHTML =
+            `You have ${remaining} more glasses of water to drink today.<br>Keep it up!`;
+
+    } else {
+
+        waterMessage.textContent =
+            "You've reached your daily water target! Well done!";
+
+    }
+
+    waterInput.value = "";
+    waterPopup.classList.remove("active");
+
 });
-
-resetButton.addEventListener("click", function () {
-    waterIntake = 0;
-    updateProgress();
-});
-
-updateProgress();

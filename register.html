@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UniWell Register</title>
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+    <main class="register-page">
+
+        <header class="register-header">
+
+            <div class="brand">
+                <h1>UniWell</h1>
+                <p>Your wellbeing, your journey</p>
+            </div>
+
+        </header>
+
+        <section class="register-container">
+
+            <h2>Hello There!</h2>
+
+            <form id="register-form">
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password:</label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="full-name">Full Name:</label>
+
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="full-name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="student-number">Student Number:</label>
+
+                    <input
+                        type="text"
+                        id="student-number"
+                        name="student-number"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="date-of-birth">Date of Birth:</label>
+
+                    <input
+                        type="date"
+                        id="date-of-birth"
+                        name="date-of-birth"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="register-button">
+                    Send Email
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="register.js"></script>
+
+</body>
+</html>

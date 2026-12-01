@@ -1,0 +1,69 @@
+const openPopupButton = document.getElementById("open-sleep-popup");
+const closePopupButton = document.getElementById("close-sleep-popup");
+const sleepPopup = document.getElementById("sleep-popup");
+
+const hoursInput = document.getElementById("sleep-hours");
+const minutesInput = document.getElementById("sleep-minutes");
+
+const sleepTotalDisplay = document.getElementById("sleep-total");
+const sleepMessage = document.getElementById("sleep-message");
+
+let totalSleepMinutes = 0;
+
+const sleepTarget = 8 * 60;
+
+openPopupButton.addEventListener("click", () => {
+    sleepPopup.classList.add("active");
+});
+
+closePopupButton.addEventListener("click", () => {
+
+    const hours = hoursInput.value === "" ? 0 : Number(hoursInput.value);
+    const minutes = minutesInput.value === "" ? 0 : Number(minutesInput.value);
+
+    if (
+        !Number.isInteger(hours) ||
+        !Number.isInteger(minutes) ||
+        hours < 0 ||
+        hours > 24 ||
+        minutes < 0 ||
+        minutes > 59 ||
+        (hours === 0 && minutes === 0)
+    ) {
+        alert("Please enter a valid number of hours and minutes.");
+        return;
+    }
+
+    const addedSleep = (hours * 60) + minutes;
+
+    totalSleepMinutes += addedSleep;
+
+    const totalHours = Math.floor(totalSleepMinutes / 60);
+    const totalMinutes = totalSleepMinutes % 60;
+
+    sleepTotalDisplay.textContent =
+        `${totalHours} hours and ${totalMinutes} minutes`;
+
+    const remaining = sleepTarget - totalSleepMinutes;
+
+    if (remaining > 0) {
+
+        const remainingHours = Math.floor(remaining / 60);
+        const remainingMinutes = remaining % 60;
+
+        sleepMessage.innerHTML =
+            `You need ${remainingHours} hours and ${remainingMinutes} minutes more sleep.<br>You can do it!`;
+
+    } else {
+
+        sleepMessage.textContent =
+            "You've reached your 8-hour sleep target! Well done!";
+
+    }
+
+    hoursInput.value = "";
+    minutesInput.value = "";
+
+    sleepPopup.classList.remove("active");
+
+});
