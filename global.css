@@ -34,7 +34,7 @@ a {
     width: 116px;
     height: 79px;
     border: none;
-    border-top-right-radius: 25px;
+    border-radius: 25px;
     background-color: #FFFDD0;
     color: #160A58;
     font-family: inherit;

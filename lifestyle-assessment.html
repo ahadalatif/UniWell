@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UniWell – Lifestyle Assessment</title>
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="lifestyle-assessment.css">
+</head>
+
+<body>
+
+    <main class="lifestyle-page">
+
+        <header class="lifestyle-header">
+
+            <div class="lifestyle-brand">
+                <h1>UniWell</h1>
+                <p>Your wellbeing, your journey</p>
+            </div>
+
+            <div class="menu-container">
+
+    <button class="menu-button" type="button">
+        Menu
+    </button>
+
+    <nav class="dropdown-menu">
+        <a href="home.html">Home</a>
+        <a href="water-intake.html">Water Intake</a>
+        <a href="sleep-tracker.html">Sleep Tracker</a>
+        <a href="exercise-log.html">Exercise Log</a>
+    </nav>
+
+</div>
+
+        </header>
+
+        <section class="assessment-content">
+
+            <h2>Lifestyle Assessment</h2>
+
+            <p class="assessment-description">
+                Tell us a little about your lifestyle and wellbeing.
+            </p>
+
+            <form id="lifestyle-form">
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="1" max="120">
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender">
+                        <option value="">Select an option</option>
+                        <option value="Female">Female</option>
+                        <option value="Male">Male</option>
+                        <option value="Non-binary">Non-binary</option>
+                        <option value="Prefer not to say">Prefer not to say</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="sex">Sex (at Birth)</label>
+                    <select id="sex" name="sex">
+                        <option value="">Select an option</option>
+                        <option value="Female">Female</option>
+                        <option value="Male">Male</option>
+                        <option value="Intersex">Intersex</option>
+                        <option value="Prefer not to say">Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="height">Height (cm)</label>
+                    <input type="number" id="height" name="height" min="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="weight">Weight (kg)</label>
+                    <input type="number" id="weight" name="weight" min="1" step="0.1">
+                </div>
+
+                <div class="form-group">
+                    <label for="diet">Usual Diet</label>
+                    <select id="diet" name="diet">
+                        <option value="">Select an option</option>
+                        <option value="Balanced">Balanced</option>
+                        <option value="Vegetarian">Vegetarian</option>
+                        <option value="Vegan">Vegan</option>
+                        <option value="Mostly home-cooked">Mostly home-cooked</option>
+                        <option value="Mostly takeaway or convenience food">Mostly takeaway or convenience food</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="restrictions">Dietary Restrictions</label>
+                    <input type="text" id="restrictions" name="restrictions"
+                        placeholder="Enter any restrictions (optional)">
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Year of Study</label>
+                    <select id="year" name="year">
+                        <option value="">Select an option</option>
+                        <option value="Foundation">Foundation Year</option>
+                        <option value="First">First Year</option>
+                        <option value="Second">Second Year</option>
+                        <option value="Third">Third Year</option>
+                        <option value="Fourth">Fourth Year</option>
+                        <option value="Postgraduate">Postgraduate</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="sleep">Hours of Sleep</label>
+                    <input type="number" id="sleep" name="sleep"
+                        min="0" max="24" step="0.5">
+                </div>
+
+                <div class="form-group">
+                    <label for="exercise">Exercise Level</label>
+                    <select id="exercise" name="exercise">
+                        <option value="">Select an option</option>
+                        <option value="Low">Low</option>
+                        <option value="Moderate">Moderate</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="disability">Disability (Optional)</label>
+                    <input type="text" id="disability" name="disability"
+                        placeholder="Enter if you wish">
+                </div>
+
+                <div class="form-group">
+                    <label for="social">Social Level</label>
+                    <select id="social" name="social">
+                        <option value="">Select an option</option>
+                        <option value="Very active">Very active</option>
+                        <option value="Moderately active">Moderately active</option>
+                        <option value="Not very active">Not very active</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mental-health">Mental Health (Optional)</label>
+                    <select id="mental-health" name="mentalHealth">
+                        <option value="">Prefer not to answer</option>
+                        <option value="Very good">Very good</option>
+                        <option value="Good">Good</option>
+                        <option value="Average">Average</option>
+                        <option value="Poor">Poor</option>
+                        <option value="Very poor">Very poor</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="save-button">
+                    Save
+                </button>
+
+                <p id="save-message"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="lifestyle-assessment.js"></script>
+    <script src="menu.js"></script>
+
+</body>
+
+</html>

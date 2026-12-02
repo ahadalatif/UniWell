@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniWell – My Current Lifestyle</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="my-current-lifestyle.css">
+</head>
+<body>
+
+<main class="lifestyle-page">
+
+    <header class="lifestyle-header">
+        <div class="lifestyle-brand">
+            <h1>UniWell</h1>
+            <p>Your wellbeing, your journey</p>
+        </div>
+
+        <div class="menu-container">
+            <button class="menu-button" type="button">Menu</button>
+
+            <nav class="dropdown-menu">
+                <a href="home.html">Home</a>
+                <a href="water-intake.html">Water Intake</a>
+                <a href="sleep-tracker.html">Sleep Tracker</a>
+                <a href="exercise-log.html">Exercise Log</a>
+                <a href="my-current-lifestyle.html">My Current Lifestyle</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="lifestyle-content">
+
+        <h2>My Current Lifestyle</h2>
+
+        <!-- Current aims -->
+        <div class="aims-card">
+
+            <h3>My Aims</h3>
+
+            <div class="aims-list">
+                <div class="aim-labels">
+                    <p>Water</p>
+                    <p>Sleep</p>
+                    <p>Exercise</p>
+                </div>
+
+                <div class="aim-values">
+                    <p><span id="water-display">10</span> Glasses</p>
+                    <p><span id="sleep-display">8</span> Hours</p>
+                    <p><span id="exercise-display">45</span> Minutes</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Retake quiz -->
+        <a href="lifestyle-assessment.html" class="retake-button">
+            Retake the Lifestyle Quiz
+        </a>
+
+        <!-- Manually change aims -->
+        <div class="manual-aims-card">
+
+            <h3>Manually Change Aims</h3>
+
+            <form id="aims-form">
+
+                <div class="manual-aims-list">
+
+                    <div class="manual-labels">
+                        <label for="water-input">Water</label>
+                        <label for="sleep-input">Sleep</label>
+                        <label for="exercise-input">Exercise</label>
+                    </div>
+
+                    <div class="manual-inputs">
+
+                        <div class="aim-input">
+                            <input type="number" id="water-input" min="1" required>
+                            <span>Glasses</span>
+                        </div>
+
+                        <div class="aim-input">
+                            <input type="number" id="sleep-input" min="1" max="24" required>
+                            <span>Hours</span>
+                        </div>
+
+                        <div class="aim-input">
+                            <input type="number" id="exercise-input" min="1" required>
+                            <span>Minutes</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button type="submit" class="save-button">Save</button>
+
+                <p id="save-message"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="my-current-lifestyle.js"></script>
+<script src="menu.js"></script>
+
+</body>
+</html>
