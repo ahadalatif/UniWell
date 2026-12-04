@@ -1,0 +1,208 @@
+.lifestyle-page {
+    min-height: 100vh;
+    background-color: #FFFDD0;
+    color: #160A58;
+    font-family: Georgia, serif;
+}
+
+/* Header */
+
+.lifestyle-header {
+    width: 100%;
+    min-height: 79px;
+    background-color: #67987A;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 23px;
+}
+
+.lifestyle-brand h1 {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 3px;
+}
+
+.lifestyle-brand p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Main content */
+
+.lifestyle-content {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 28px 17px 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lifestyle-content h2 {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 25px;
+}
+
+/* Current aims card */
+
+.aims-card,
+.manual-aims-card {
+    width: 240px;
+    background-color: rgba(158, 87, 7, 0.72);
+    border-radius: 25px;
+    padding: 20px 14px;
+}
+
+.aims-card {
+    min-height: 183px;
+    margin-bottom: 33px;
+}
+
+.aims-card h3 {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+.aims-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aim-labels p,
+.aim-values p {
+    font-size: 20px;
+    margin: 0 0 5px;
+    line-height: 1.35;
+}
+
+.aim-values {
+    text-align: left;
+}
+
+/* Retake quiz button */
+
+.retake-button {
+    width: 278px;
+    min-height: 116px;
+    background-color: #86856D;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #160A58;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 33px;
+}
+
+.retake-button:hover {
+    opacity: 0.9;
+}
+
+/* Manual aims card */
+
+.manual-aims-card {
+    min-height: 183px;
+}
+
+.manual-aims-card h3 {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+.manual-aims-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.manual-labels {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.manual-labels label {
+    font-size: 20px;
+}
+
+.manual-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.aim-input {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.aim-input input {
+    width: 39px;
+    border: none;
+    border-bottom: 1px solid #160A58;
+    background: transparent;
+    color: #160A58;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+.aim-input span {
+    font-size: 14px;
+}
+
+/* Save button */
+
+.save-button {
+    display: block;
+    width: 160px;
+    height: 30px;
+    margin: 20px auto 0;
+    background-color: #86856D;
+    color: #160A58;
+    border: none;
+    border-radius: 25px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.save-button:hover {
+    opacity: 0.9;
+}
+
+#save-message {
+    text-align: center;
+    font-size: 12px;
+    margin: 8px 0 0;
+}
+
+/* Smaller screens */
+
+@media (max-width: 350px) {
+
+    .lifestyle-content {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .retake-button {
+        width: 95%;
+    }
+
+}

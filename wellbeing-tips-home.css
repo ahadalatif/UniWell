@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    background-color: #FFFDD0;
+    font-family: Georgia, serif;
+}
+
+
+/* Header */
+
+.wellbeing-header {
+    width: 100%;
+    height: 79px;
+    background-color: #67987A;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 25px 25px 0 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wellbeing-brand {
+    margin-left: 23px;
+}
+
+.wellbeing-brand h1 {
+    margin: 0;
+    color: #160A58;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.wellbeing-brand p {
+    margin: 0;
+    color: #160A58;
+    font-size: 12px;
+}
+
+
+/* Main content */
+
+.wellbeing-container {
+    text-align: center;
+    padding-top: 28px;
+}
+
+.wellbeing-container h2 {
+    color: #160A58;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+
+/* Wellbeing cards */
+
+.wellbeing-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 33px;
+}
+
+.wellbeing-card {
+    width: 281px;
+    height: 167px;
+    background-color: rgba(158, 87, 7, 0.72);
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+    padding: 7px 10px 9px;
+}
+
+.wellbeing-card h3 {
+    color: #160A58;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0;
+    line-height: 25px;
+}
+
+
+/* Open buttons */
+
+.open-button {
+    width: 84px;
+    height: 23px;
+    background-color: #86856D;
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #160A58;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.open-button:hover {
+    opacity: 0.8;
+}

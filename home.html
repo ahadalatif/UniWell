@@ -1,143 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
+<title>UniWell – Dashboard</title>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>UniWell – Dashboard</title>
-
-    <link rel="stylesheet" href="global.css">
-    <link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="home.css">
 </head>
-
 <body>
+<main class="dashboard">
 
-    <main class="dashboard">
+    <header class="dashboard-header">
 
-        <header class="dashboard-header">
+        <div class="brand">
+            <h1>UniWell</h1>
+            <p>Your wellbeing, your journey</p>
+        </div>
 
-            <div class="brand">
-                <h1>UniWell</h1>
-                <p>Your wellbeing, your journey</p>
+        <div class="menu-container">
+    <button class="menu-button" type="button">Menu</button>
+
+    <nav class="dropdown-menu">
+        <a href="my-habits.html">My Habits</a>
+        <a href="wellbeing-tips-home.html">Wellbeing Tips</a>
+        <a href="progress.html">Progress</a>
+    </nav>
+</div>
+
+    </header>
+
+    <section class="welcome-section">
+
+        <h2>Welcome Back, {Name}</h2>
+
+        <p>
+            Here is your lifestyle and wellness status update for today.
+        </p>
+
+    </section>
+
+    <section class="status-monitor">
+
+        <h3>Daily Status Monitor</h3>
+
+        <div class="status-content">
+
+            <div class="progress-circle">
+                <span>68%</span>
+                <small>Done</small>
             </div>
 
-            <div class="menu-container">
+            <div class="status-details">
 
-                <button class="menu-button" type="button">
-                    Menu
-                </button>
-
-                <nav class="dropdown-menu">
-                    <a href="home.html">Home</a>
-                    <a href="water-intake.html">Water Intake</a>
-                    <a href="sleep-tracker.html">Sleep Tracker</a>
-                </nav>
+                <p>Water Intake: <strong>60%</strong></p>
+                <p>Sleep Target: <strong>85%</strong></p>
+                <p>Exercise Target: <strong>40%</strong></p>
 
             </div>
 
-        </header>
+        </div>
 
-        <section class="welcome-section">
+    </section>
 
-            <h2>Welcome Back, {Name}</h2>
+    <section class="features-section">
+
+        <div class="feature-card">
+            <h3>Water Intake</h3>
 
             <p>
-                Here is your lifestyle and wellness status update for today.
+                Track your glasses and stay hydrated safely.
             </p>
 
-        </section>
+            <button type="button" onclick="window.location.href='water-intake.html'">
+                Open
+            </button>
+        </div>
 
-        <section class="status-monitor">
+        <div class="feature-card">
+            <h3>Sleep Tracker</h3>
 
-            <h3>Daily Status Monitor</h3>
+            <p>
+                Log restful hours and optimise your sleep cycles.
+            </p>
 
-            <div class="status-content">
+            <button type="button" onclick="window.location.href='sleep-tracker.html'">
+                Open
+            </button>
+        </div>
 
-                <div class="progress-circle">
-                    <span>68%</span>
-                    <small>Done</small>
-                </div>
+        <div class="feature-card">
+            <h3>Exercise Log</h3>
 
-                <div class="status-details">
+            <p>
+                Record your active minutes and walks easily.
+            </p>
 
-                    <p>Water Intake: <strong>60%</strong></p>
-                    <p>Sleep Target: <strong>85%</strong></p>
-                    <p>Exercise Target: <strong>40%</strong></p>
+            <button type="button" onclick="window.location.href='exercise-log.html'">
+                Open
+            </button>
+        </div>
 
-                </div>
+        <div class="feature-card">
+            <h3>Healthy Eating</h3>
 
-            </div>
+            <p>
+                Discover nutritious recipe options on a budget.
+            </p>
 
-        </section>
+            <button type="button" onclick="window.location.href='healthy-eating.html'">
+                Open
+            </button>
+        </div>
 
-        <section class="features-section">
+        <div class="feature-card">
+            <h3>Stress Management</h3>
 
-            <div class="feature-card">
-                <h3>Water Intake</h3>
+            <p>
+                Explore breathing exercises and relaxation techniques.
+            </p>
 
-                <p>
-                    Track your glasses and stay hydrated safely.
-                </p>
+            <button type="button" onclick="window.location.href='stress-management.html'">
+                Open
+            </button>
+        </div>
 
-                <button type="button">Open</button>
-            </div>
+        <div class="feature-card">
+            <h3>Social Wellbeing</h3>
 
-            <div class="feature-card">
-                <h3>Sleep Tracker</h3>
+            <p>
+                Discover wellbeing activities and student events.
+            </p>
 
-                <p>
-                    Log restful hours and optimise your sleep cycles.
-                </p>
+            <button type="button" onclick="window.location.href='social-wellbeing.html'">
+                Open
+            </button>
+        </div>
 
-                <button type="button">Open</button>
-            </div>
+    </section>
 
-            <div class="feature-card">
-                <h3>Exercise Log</h3>
+</main>
 
-                <p>
-                    Record your active minutes and walks easily.
-                </p>
-
-                <button type="button">Open</button>
-            </div>
-
-            <div class="feature-card">
-                <h3>Healthy Eating</h3>
-
-                <p>
-                    Discover nutritious recipe options on a budget.
-                </p>
-
-                <button type="button">Open</button>
-            </div>
-
-            <div class="feature-card">
-                <h3>Stress Management</h3>
-
-                <p>
-                    Explore breathing exercises and relaxation techniques.
-                </p>
-
-                <button type="button">Open</button>
-            </div>
-
-            <div class="feature-card">
-                <h3>Social Wellbeing</h3>
-
-                <p>
-                    Discover wellbeing activities and student events.
-                </p>
-
-                <button type="button">Open</button>
-            </div>
-
-        </section>
-
-    </main>
-
-    <script src="menu.js"></script>
-
+<script src="menu.js"></script>
 </body>
 </html>
