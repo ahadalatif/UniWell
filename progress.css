@@ -4,15 +4,12 @@ body {
     font-family: Georgia, serif;
 }
 
-/* Header */
-
 .habits-header {
     width: 100%;
     height: 79px;
     background-color: #67987A;
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
     border-radius: 25px 25px 0 0;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -35,8 +32,6 @@ body {
     font-size: 12px;
 }
 
-/* Main Container */
-
 .habits-container {
     width: 360px;
     max-width: 100%;
@@ -53,8 +48,6 @@ body {
     font-weight: normal;
     margin: 0 0 12px;
 }
-
-/* Daily Status */
 
 .daily-status {
     width: 214px;
@@ -81,7 +74,6 @@ body {
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
     border-radius: 50%;
     margin: 0 auto;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -93,8 +85,6 @@ body {
     line-height: 25px;
     margin: 0;
 }
-
-/* Habit Cards */
 
 .habits-grid {
     display: grid;
@@ -111,11 +101,9 @@ body {
     background-color: rgba(158, 87, 7, 0.72);
     border-radius: 25px;
     text-decoration: none;
-
     display: flex;
     flex-direction: column;
     align-items: center;
-
     box-sizing: border-box;
 }
 
@@ -128,32 +116,24 @@ body {
     min-height: 25px;
 }
 
-/* Graph Boxes */
-
 .habit-graph {
     width: 100px;
     height: 108px;
     background-color: #FFFDD0;
     border-radius: 25px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     box-sizing: border-box;
     padding: 12px;
 }
 
-/* Graph Bars */
-
 .graph-bars {
     width: 100%;
     height: 75px;
-
     display: flex;
     align-items: flex-end;
     justify-content: space-around;
-
     border-bottom: 1px solid #160A58;
     border-left: 1px solid #160A58;
     padding: 0 4px;
@@ -166,8 +146,6 @@ body {
     border-radius: 3px 3px 0 0;
 }
 
-/* Article Counts */
-
 .article-count span {
     color: #160A58;
     font-size: 16px;
@@ -175,16 +153,37 @@ body {
     line-height: 25px;
 }
 
-/* Hover Effect */
-
 .habit-card:hover {
     opacity: 0.85;
 }
 
-/* Smaller Screens */
+.options-section {
+    margin-top: 30px;
+    padding-bottom: 30px;
+}
+
+.options-section h2 {
+    color: #160A58;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0 0 20px;
+}
+
+.logout-button {
+    width: 281px;
+    height: 59px;
+    background-color: #86856D;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 25px;
+    color: #160A58;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: normal;
+    cursor: default;
+}
 
 @media (max-width: 350px) {
-
     .habits-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 7px;
@@ -194,5 +193,4 @@ body {
     .habit-card {
         width: 100%;
     }
-
 }

@@ -5,8 +5,6 @@
     font-family: Georgia, serif;
 }
 
-/* Header */
-
 .lifestyle-header {
     width: 100%;
     min-height: 79px;
@@ -29,8 +27,6 @@
     margin: 0;
 }
 
-/* Main content */
-
 .lifestyle-content {
     width: 100%;
     max-width: 400px;
@@ -47,8 +43,6 @@
     text-align: center;
     margin: 0 0 25px;
 }
-
-/* Current aims card */
 
 .aims-card,
 .manual-aims-card {
@@ -86,8 +80,6 @@
     text-align: left;
 }
 
-/* Retake quiz button */
-
 .retake-button {
     width: 278px;
     min-height: 116px;
@@ -108,8 +100,6 @@
 .retake-button:hover {
     opacity: 0.9;
 }
-
-/* Manual aims card */
 
 .manual-aims-card {
     min-height: 183px;
@@ -166,8 +156,6 @@
     font-size: 14px;
 }
 
-/* Save button */
-
 .save-button {
     display: block;
     width: 160px;
@@ -192,10 +180,7 @@
     margin: 8px 0 0;
 }
 
-/* Smaller screens */
-
 @media (max-width: 350px) {
-
     .lifestyle-content {
         padding-left: 10px;
         padding-right: 10px;
@@ -204,5 +189,4 @@
     .retake-button {
         width: 95%;
     }
-
 }
