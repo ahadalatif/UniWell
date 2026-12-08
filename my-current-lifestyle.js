@@ -10,19 +10,15 @@ const exerciseDisplay = document.getElementById("exercise-display");
 
 const saveMessage = document.getElementById("save-message");
 
-// Default aims
 const defaultAims = {
     water: 10,
     sleep: 8,
     exercise: 45
 };
 
-// Load saved aims or use default aims
 let savedAims = JSON.parse(localStorage.getItem("lifestyleAims")) || defaultAims;
 
-// Display the aims
 function displayAims() {
-
     waterDisplay.textContent = savedAims.water;
     sleepDisplay.textContent = savedAims.sleep;
     exerciseDisplay.textContent = savedAims.exercise;
@@ -30,12 +26,9 @@ function displayAims() {
     waterInput.value = savedAims.water;
     sleepInput.value = savedAims.sleep;
     exerciseInput.value = savedAims.exercise;
-
 }
 
-// Save manually changed aims
 aimsForm.addEventListener("submit", (event) => {
-
     event.preventDefault();
 
     savedAims = {
@@ -44,15 +37,11 @@ aimsForm.addEventListener("submit", (event) => {
         exercise: Number(exerciseInput.value)
     };
 
-    // Save aims in localStorage
     localStorage.setItem("lifestyleAims", JSON.stringify(savedAims));
 
-    // Update displayed aims
     displayAims();
 
     saveMessage.textContent = "Your aims have been saved!";
-
 });
 
-// Display saved aims when the page loads
 displayAims();

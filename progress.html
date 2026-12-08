@@ -3,16 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Habits - UniWell</title>
-
+    <title>My Monthly Progress - UniWell</title>
     <link rel="stylesheet" href="global.css">
     <link rel="stylesheet" href="progress.css">
 </head>
-
 <body>
 
     <header class="habits-header">
-
         <div class="habits-brand">
             <h1>UniWell</h1>
             <p>Your wellbeing, your journey</p>
@@ -20,41 +17,27 @@
 
         <div class="menu-container">
             <button class="menu-button" type="button">Menu</button>
-
             <nav class="dropdown-menu">
                 <a href="my-habits.html">My Habits</a>
                 <a href="wellbeing-tips-home.html">Wellbeing Tips</a>
                 <a href="progress.html">Progress</a>
             </nav>
         </div>
-
     </header>
 
     <main class="habits-container">
-
         <h2>My Monthly Progress</h2>
 
-        <!-- Daily Status -->
-
         <section class="daily-status">
-
             <h3>Daily Status</h3>
-
             <div class="progress-circle">
                 <p>68%<br>Done</p>
             </div>
-
         </section>
 
-        <!-- Habit Cards -->
-
         <section class="habits-grid">
-
-            <!-- Water Intake -->
-
             <a href="water-intake.html" class="habit-card">
                 <h3>Water Intake</h3>
-
                 <div class="habit-graph">
                     <div class="graph-bars">
                         <span style="height: 35%;"></span>
@@ -66,11 +49,8 @@
                 </div>
             </a>
 
-            <!-- Exercise Log -->
-
             <a href="exercise-log.html" class="habit-card">
                 <h3>Exercise Log</h3>
-
                 <div class="habit-graph">
                     <div class="graph-bars">
                         <span style="height: 45%;"></span>
@@ -82,11 +62,8 @@
                 </div>
             </a>
 
-            <!-- Sleep Log -->
-
             <a href="sleep-tracker.html" class="habit-card">
                 <h3>Sleep Log</h3>
-
                 <div class="habit-graph">
                     <div class="graph-bars">
                         <span style="height: 80%;"></span>
@@ -98,11 +75,8 @@
                 </div>
             </a>
 
-            <!-- Healthy Eating -->
-
             <a href="healthy-eating.html" class="habit-card">
                 <h3>Healthy Eating</h3>
-
                 <div class="habit-graph">
                     <div class="graph-bars">
                         <span style="height: 50%;"></span>
@@ -114,31 +88,29 @@
                 </div>
             </a>
 
-            <!-- Stress Management -->
-
             <a href="stress-management.html" class="habit-card">
                 <h3>Stress <br>Management</h3>
-
                 <div class="habit-graph article-count">
                     <span>6 Articles Read</span>
                 </div>
             </a>
 
-            <!-- Social Wellbeing -->
-
             <a href="social-wellbeing.html" class="habit-card">
                 <h3>Social<br>Wellbeing</h3>
-
                 <div class="habit-graph article-count">
                     <span>2 Articles Read</span>
                 </div>
             </a>
-
         </section>
 
+        <section class="options-section">
+            <h2>Options</h2>
+            <button class="logout-button" type="button">
+                Log Out
+            </button>
+        </section>
     </main>
 
     <script src="menu.js"></script>
-
 </body>
 </html>
