@@ -62,4 +62,21 @@ body {
     background-color: rgba(158, 87, 7, 0.72);
     border-radius: 25px;
     box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.social-article-card a {
+    color: black;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    text-decoration: underline;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.social-article-card a:hover {
+    color: #160A58;
 }
