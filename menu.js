@@ -1,3 +1,8 @@
+import { auth } from "./firebase-config.js";
+
+import {
+    signOut
+} from "https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js";
 const menuButton = document.querySelector(".menu-button");
 const menuContainer = document.querySelector(".menu-container");
 
@@ -18,6 +23,45 @@ if (menuButton && menuContainer) {
     menuLinks.forEach(link => {
         link.addEventListener("click", () => {
             menuContainer.classList.remove("open");
+            // Securely sign the user out of Firebase
+async function logoutUser(event) {
+
+    event.preventDefault();
+
+    try {
+
+        await signOut(auth);
+
+        window.location.replace("login.html");
+
+    } catch (error) {
+
+        alert("Unable to log out. Please try again.");
+
+    }
+
+}
+const dropdownMenu = document.querySelector(".dropdown-menu");
+
+if (dropdownMenu) {
+
+    const logoutLink = document.createElement("a");
+
+    logoutLink.href = "login.html";
+    logoutLink.textContent = "Log Out";
+
+    logoutLink.addEventListener("click", logoutUser);
+
+    dropdownMenu.appendChild(logoutLink);
+
+}
+            const logoutButtons = document.querySelectorAll(".logout-button");
+
+logoutButtons.forEach(button => {
+
+    button.addEventListener("click", logoutUser);
+
+});
         });
     });
 
