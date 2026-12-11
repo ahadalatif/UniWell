@@ -36,7 +36,13 @@ closePopupButton.addEventListener("click", () => {
 
     const addedSleep = (hours * 60) + minutes;
 
-    totalSleepMinutes += addedSleep;
+// Prevent impossible daily sleep totals
+if (totalSleepMinutes + addedSleep > 1440) {
+    alert("Your daily sleep total cannot exceed 24 hours.");
+    return;
+}
+
+totalSleepMinutes += addedSleep;
 
     const totalHours = Math.floor(totalSleepMinutes / 60);
     const totalMinutes = totalSleepMinutes % 60;
