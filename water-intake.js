@@ -17,10 +17,16 @@ closePopupButton.addEventListener("click", () => {
 
     const amount = Number(waterInput.value);
 
-    if (!Number.isInteger(amount) || amount <= 0) {
-        alert("Please enter a valid number of glasses.");
-        return;
-    }
+    
+if (!Number.isInteger(amount) || amount <= 0 || amount > 30) {
+    alert("Please enter a whole number between 1 and 30 glasses.");
+    return;
+}
+
+if (waterTotal + amount > 30) {
+    alert("Your recorded daily total cannot exceed 30 glasses.");
+    return;
+}
 
     waterTotal += amount;
 
