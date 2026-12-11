@@ -17,10 +17,14 @@ closePopupButton.addEventListener("click", () => {
 
     const amount = Number(exerciseInput.value);
 
-    if (!Number.isInteger(amount) || amount <= 0) {
-        alert("Please enter a valid number of exercise minutes.");
-        return;
-    }
+    if (!Number.isInteger(amount) || amount <= 0 || amount > 1440) {
+    alert("Please enter a whole number between 1 and 1440 minutes.");
+    return;
+}
+if (exerciseTotal + amount > 1440) {
+    alert("Your daily exercise total cannot exceed 24 hours.");
+    return;
+}
 
     exerciseTotal += amount;
 
