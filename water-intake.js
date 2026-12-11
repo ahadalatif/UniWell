@@ -36,8 +36,11 @@ if (waterTotal + amount > 30) {
 
     if (remaining > 0) {
 
-        waterMessage.innerHTML =
-            `You have ${remaining} more glasses of water to drink today.<br>Keep it up!`;
+        waterMessage.textContent =
+    `You have ${remaining} more glasses of water to drink today.`;
+
+waterMessage.appendChild(document.createElement("br"));
+waterMessage.appendChild(document.createTextNode("Keep it up!"));
 
     } else {
 
