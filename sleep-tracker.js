@@ -8,9 +8,44 @@ const minutesInput = document.getElementById("sleep-minutes");
 const sleepTotalDisplay = document.getElementById("sleep-total");
 const sleepMessage = document.getElementById("sleep-message");
 
+const sleepTarget = 8 * 60;
+const today = new Date().toLocaleDateString();
+
 let totalSleepMinutes = 0;
 
-const sleepTarget = 8 * 60;
+const savedSleep = JSON.parse(localStorage.getItem("sleepData"));
+
+if (savedSleep && savedSleep.date === today) {
+    totalSleepMinutes = savedSleep.total;
+}
+
+function updateSleepDisplay() {
+
+    const totalHours = Math.floor(totalSleepMinutes / 60);
+    const totalMinutes = totalSleepMinutes % 60;
+
+    sleepTotalDisplay.textContent =
+        `${totalHours} hours and ${totalMinutes} minutes`;
+
+    const remaining = sleepTarget - totalSleepMinutes;
+
+    if (remaining > 0) {
+
+        const remainingHours = Math.floor(remaining / 60);
+        const remainingMinutes = remaining % 60;
+
+        sleepMessage.innerHTML =
+            `You need ${remainingHours} hours and ${remainingMinutes} minutes more sleep.<br>You can do it!`;
+
+    } else {
+
+        sleepMessage.textContent =
+            "You've reached your 8-hour sleep target! Well done!";
+
+    }
+}
+
+updateSleepDisplay();
 
 openPopupButton.addEventListener("click", () => {
     sleepPopup.classList.add("active");
@@ -38,32 +73,15 @@ closePopupButton.addEventListener("click", () => {
 
     totalSleepMinutes += addedSleep;
 
-    const totalHours = Math.floor(totalSleepMinutes / 60);
-    const totalMinutes = totalSleepMinutes % 60;
+    localStorage.setItem("sleepData", JSON.stringify({
+        date: today,
+        total: totalSleepMinutes
+    }));
 
-    sleepTotalDisplay.textContent =
-        `${totalHours} hours and ${totalMinutes} minutes`;
-
-    const remaining = sleepTarget - totalSleepMinutes;
-
-    if (remaining > 0) {
-
-        const remainingHours = Math.floor(remaining / 60);
-        const remainingMinutes = remaining % 60;
-
-        sleepMessage.innerHTML =
-            `You need ${remainingHours} hours and ${remainingMinutes} minutes more sleep.<br>You can do it!`;
-
-    } else {
-
-        sleepMessage.textContent =
-            "You've reached your 8-hour sleep target! Well done!";
-
-    }
+    updateSleepDisplay();
 
     hoursInput.value = "";
     minutesInput.value = "";
 
     sleepPopup.classList.remove("active");
-
 });
