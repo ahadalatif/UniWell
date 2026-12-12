@@ -6,8 +6,34 @@ const exerciseInput = document.getElementById("exercise-amount");
 const exerciseTotalDisplay = document.getElementById("exercise-total");
 const exerciseMessage = document.getElementById("exercise-message");
 
-let exerciseTotal = 18;
 const exerciseTarget = 45;
+const today = new Date().toLocaleDateString();
+
+let exerciseTotal = 0;
+
+const savedExercise = JSON.parse(localStorage.getItem("exerciseData"));
+
+if (savedExercise && savedExercise.date === today) {
+    exerciseTotal = savedExercise.total;
+}
+
+function updateExerciseDisplay() {
+
+    exerciseTotalDisplay.textContent =
+        `You have had ${exerciseTotal} minutes of exercise so far today`;
+
+    const remaining = exerciseTarget - exerciseTotal;
+
+    if (remaining > 0) {
+        exerciseMessage.textContent =
+            `You have ${remaining} more minutes of exercise to hit your target today. Nearly there!`;
+    } else {
+        exerciseMessage.textContent =
+            "You've reached your daily exercise target! Well done!";
+    }
+}
+
+updateExerciseDisplay();
 
 openPopupButton.addEventListener("click", () => {
     exercisePopup.classList.add("active");
@@ -24,20 +50,13 @@ closePopupButton.addEventListener("click", () => {
 
     exerciseTotal += amount;
 
-    exerciseTotalDisplay.textContent =
-        `You have had ${exerciseTotal} minutes of exercise so far today`;
+    localStorage.setItem("exerciseData", JSON.stringify({
+        date: today,
+        total: exerciseTotal
+    }));
 
-    const remaining = exerciseTarget - exerciseTotal;
-
-    if (remaining > 0) {
-        exerciseMessage.textContent =
-            `You have ${remaining} more minutes of exercise to hit your target today. Nearly there!`;
-    } else {
-        exerciseMessage.textContent =
-            "You've reached your daily exercise target! Well done!";
-    }
+    updateExerciseDisplay();
 
     exerciseInput.value = "";
     exercisePopup.classList.remove("active");
-
 });
