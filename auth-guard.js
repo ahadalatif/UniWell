@@ -13,6 +13,5 @@ onAuthStateChanged(auth, (user) => {
         window.location.replace("login.html");
 
     }
-<script type="module" src="auth-guard.js"></script>
-<script type="module" src="menu.js"></script>
+
 });
