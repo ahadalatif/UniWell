@@ -2,7 +2,9 @@ import { auth, db } from "./firebase-config.js";
 
 import {
     createUserWithEmailAndPassword,
-    updateProfile
+    updateProfile,
+    setPersistence,
+    browserSessionPersistence
 } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js";
 
 import {
@@ -11,9 +13,8 @@ import {
     serverTimestamp
 } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js";
 
-console.log("UniWell registration script loaded");
-
 const registerForm = document.getElementById("register-form");
+const registerButton = registerForm.querySelector('button[type="submit"]');
 
 const registerMessage = document.createElement("p");
 registerMessage.id = "register-message";
@@ -31,22 +32,34 @@ registerForm.addEventListener("submit", async (event) => {
     const fullName = document.getElementById("full-name").value.trim();
     const studentNumber = document.getElementById("student-number").value.trim();
     const dateOfBirth = document.getElementById("date-of-birth").value;
+    if (!email || !password || !confirmPassword ||
+    !fullName || !studentNumber || !dateOfBirth) {
+
+    registerMessage.textContent = "Please complete all required fields.";
+    return;
+}
 
     if (password !== confirmPassword) {
         registerMessage.textContent = "Passwords do not match.";
         return;
     }
-
-    if (password.length < 6) {
-        registerMessage.textContent = "Password must be at least 6 characters.";
-        return;
-    }
-
+// Enforce a stronger minimum password length
+if (password.length < 15) {
+    registerMessage.textContent = "Password must be at least 15 characters.";
+    return;
+}
+  
+// Prevent duplicate registration submissions
+registerButton.disabled = true;
+    
     registerMessage.textContent = "Creating your account...";
+try {
 
-    try {
+    // Limit authentication to the browser session
+    await setPersistence(auth, browserSessionPersistence);
 
-        const userCredential = await createUserWithEmailAndPassword(
+    const userCredential = await createUserWithEmailAndPassword(
+   
             auth,
             email,
             password
@@ -66,28 +79,33 @@ registerForm.addEventListener("submit", async (event) => {
             createdAt: serverTimestamp()
         });
 
-        console.log("Registration successful");
 
         registerMessage.textContent = "Account created successfully!";
 
-        window.location.href = "home.html";
+       window.location.replace("home.html");
 
-    } catch (error) {
+   } catch (error) {
 
-        console.error("Registration error:", error);
-        console.error("Error code:", error.code);
-        console.error("Error message:", error.message);
+    // Avoid exposing sensitive account information
+    if (error.code === "auth/invalid-email") {
 
-        if (error.code === "auth/email-already-in-use") {
-            registerMessage.textContent = "This email already has an account.";
-        } else if (error.code === "auth/invalid-email") {
-            registerMessage.textContent = "Please enter a valid email address.";
-        } else if (error.code === "auth/weak-password") {
-            registerMessage.textContent = "Please choose a stronger password.";
-        } else {
-            registerMessage.textContent = "Something went wrong. Please try again.";
-        }
+        registerMessage.textContent = "Please enter a valid email address.";
+
+    } else if (error.code === "auth/weak-password") {
+
+        registerMessage.textContent = "Please choose a stronger password.";
+
+    } else {
+
+        registerMessage.textContent = "Unable to create an account. Please check your details or try signing in.";
 
     }
+
+} finally {
+
+    // Re-enable the registration button
+    registerButton.disabled = false;
+
+}
 
 });

@@ -24,8 +24,13 @@ function updateWaterDisplay() {
     const remaining = waterTarget - waterTotal;
 
     if (remaining > 0) {
-        waterMessage.innerHTML =
-            `You have ${remaining} more glasses of water to drink today.<br>Keep it up!`;
+
+        waterMessage.textContent =
+            `You have ${remaining} more glasses of water to drink today.`;
+
+        waterMessage.appendChild(document.createElement("br"));
+        waterMessage.appendChild(document.createTextNode("Keep it up!"));
+
     } else {
         waterMessage.textContent =
             "You've reached your daily water target! Well done!";
@@ -42,8 +47,13 @@ closePopupButton.addEventListener("click", () => {
 
     const amount = Number(waterInput.value);
 
-    if (!Number.isInteger(amount) || amount <= 0) {
-        alert("Please enter a valid number of glasses.");
+    if (!Number.isInteger(amount) || amount <= 0 || amount > 30) {
+        alert("Please enter a whole number between 1 and 30 glasses.");
+        return;
+    }
+
+    if (waterTotal + amount > 30) {
+        alert("Your recorded daily total cannot exceed 30 glasses.");
         return;
     }
 
@@ -58,4 +68,5 @@ closePopupButton.addEventListener("click", () => {
 
     waterInput.value = "";
     waterPopup.classList.remove("active");
+
 });

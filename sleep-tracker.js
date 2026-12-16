@@ -34,8 +34,11 @@ function updateSleepDisplay() {
         const remainingHours = Math.floor(remaining / 60);
         const remainingMinutes = remaining % 60;
 
-        sleepMessage.innerHTML =
-            `You need ${remainingHours} hours and ${remainingMinutes} minutes more sleep.<br>You can do it!`;
+        sleepMessage.textContent =
+            `You need ${remainingHours} hours and ${remainingMinutes} minutes more sleep.`;
+
+        sleepMessage.appendChild(document.createElement("br"));
+        sleepMessage.appendChild(document.createTextNode("You can do it!"));
 
     } else {
 
@@ -71,6 +74,12 @@ closePopupButton.addEventListener("click", () => {
 
     const addedSleep = (hours * 60) + minutes;
 
+    // Prevent impossible daily sleep totals
+    if (totalSleepMinutes + addedSleep > 1440) {
+        alert("Your daily sleep total cannot exceed 24 hours.");
+        return;
+    }
+
     totalSleepMinutes += addedSleep;
 
     localStorage.setItem("sleepData", JSON.stringify({
@@ -84,4 +93,5 @@ closePopupButton.addEventListener("click", () => {
     minutesInput.value = "";
 
     sleepPopup.classList.remove("active");
+
 });
