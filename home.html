@@ -19,7 +19,8 @@
     <button class="menu-button" type="button">Menu</button>
 
     <nav class="dropdown-menu">
-        <a href="my-habits.html">My Habits</a>
+         <a href="my-current-lifestyle.html">My Current Lifestyle</a>
+         <a href="my-habits.html">My Habits</a>
         <a href="wellbeing-tips-home.html">Wellbeing Tips</a>
         <a href="progress.html">Progress</a>
     </nav>
@@ -29,7 +30,7 @@
 
     <section class="welcome-section">
 
-        <h2>Welcome Back, {Name}</h2>
+        <h2>Welcome, <span id="welcome-name">there</span>!</h2>
 
         <p>
             Here is your lifestyle and wellness status update for today.
@@ -143,3 +144,14 @@
 <script src="privacy-cleanup.js"></script>
 </body>
 </html>
+<script type="module">
+    import { auth, onAuthStateChanged } from "./firebase-config.js";
+
+    onAuthStateChanged(auth, (user) => {
+        const welcomeName = document.getElementById("welcome-name");
+
+        if (user && welcomeName) {
+            welcomeName.textContent = user.displayName || "there";
+        }
+    });
+</script>

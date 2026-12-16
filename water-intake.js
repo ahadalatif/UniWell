@@ -6,16 +6,16 @@ const waterInput = document.getElementById("water-amount");
 const waterTotalDisplay = document.getElementById("water-total");
 const waterMessage = document.getElementById("water-message");
 
-let waterTotal = 0;
 const waterTarget = 10;
+const today = new Date().toLocaleDateString();
 
-openPopupButton.addEventListener("click", () => {
-    waterPopup.classList.add("active");
-});
+let waterTotal = 0;
 
-closePopupButton.addEventListener("click", () => {
+const savedWater = JSON.parse(localStorage.getItem("waterData"));
 
-    const amount = Number(waterInput.value);
+if (savedWater && savedWater.date === today) {
+    waterTotal = savedWater.total;
+}
 
     
 if (!Number.isInteger(amount) || amount <= 0 || amount > 30) {
@@ -29,6 +29,7 @@ if (waterTotal + amount > 30) {
 }
 
     waterTotal += amount;
+function updateWaterDisplay() {
 
     waterTotalDisplay.textContent = `${waterTotal} Glasses`;
 
@@ -43,11 +44,34 @@ waterMessage.appendChild(document.createElement("br"));
 waterMessage.appendChild(document.createTextNode("Keep it up!"));
 
     } else {
-
         waterMessage.textContent =
             "You've reached your daily water target! Well done!";
-
     }
+}
+
+updateWaterDisplay();
+
+openPopupButton.addEventListener("click", () => {
+    waterPopup.classList.add("active");
+});
+
+closePopupButton.addEventListener("click", () => {
+
+    const amount = Number(waterInput.value);
+
+    if (!Number.isInteger(amount) || amount <= 0) {
+        alert("Please enter a valid number of glasses.");
+        return;
+    }
+
+    waterTotal += amount;
+
+    localStorage.setItem("waterData", JSON.stringify({
+        date: today,
+        total: waterTotal
+    }));
+
+    updateWaterDisplay();
 
     waterInput.value = "";
     waterPopup.classList.remove("active");

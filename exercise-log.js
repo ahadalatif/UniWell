@@ -6,27 +6,18 @@ const exerciseInput = document.getElementById("exercise-amount");
 const exerciseTotalDisplay = document.getElementById("exercise-total");
 const exerciseMessage = document.getElementById("exercise-message");
 
-let exerciseTotal = 18;
 const exerciseTarget = 45;
+const today = new Date().toLocaleDateString();
 
-openPopupButton.addEventListener("click", () => {
-    exercisePopup.classList.add("active");
-});
+let exerciseTotal = 0;
 
-closePopupButton.addEventListener("click", () => {
+const savedExercise = JSON.parse(localStorage.getItem("exerciseData"));
 
-    const amount = Number(exerciseInput.value);
-
-    if (!Number.isInteger(amount) || amount <= 0 || amount > 1440) {
-    alert("Please enter a whole number between 1 and 1440 minutes.");
-    return;
-}
-if (exerciseTotal + amount > 1440) {
-    alert("Your daily exercise total cannot exceed 24 hours.");
-    return;
+if (savedExercise && savedExercise.date === today) {
+    exerciseTotal = savedExercise.total;
 }
 
-    exerciseTotal += amount;
+function updateExerciseDisplay() {
 
     exerciseTotalDisplay.textContent =
         `You have had ${exerciseTotal} minutes of exercise so far today`;
@@ -40,6 +31,36 @@ if (exerciseTotal + amount > 1440) {
         exerciseMessage.textContent =
             "You've reached your daily exercise target! Well done!";
     }
+}
+
+updateExerciseDisplay();
+
+openPopupButton.addEventListener("click", () => {
+    exercisePopup.classList.add("active");
+});
+
+closePopupButton.addEventListener("click", () => {
+
+    const amount = Number(exerciseInput.value);
+
+    if (!Number.isInteger(amount) || amount <= 0 || amount > 1440) {
+        alert("Please enter a whole number between 1 and 1440 minutes.");
+        return;
+    }
+
+    if (exerciseTotal + amount > 1440) {
+        alert("Your daily exercise total cannot exceed 24 hours.");
+        return;
+    }
+
+    exerciseTotal += amount;
+
+    localStorage.setItem("exerciseData", JSON.stringify({
+        date: today,
+        total: exerciseTotal
+    }));
+
+    updateExerciseDisplay();
 
     exerciseInput.value = "";
     exercisePopup.classList.remove("active");
